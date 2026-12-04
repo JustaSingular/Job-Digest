@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T11:26:51Z",
-  "count": 1779,
+  "updated": "2026-12-04T18:36:19Z",
+  "count": 1787,
   "jobs": [
     {
       "title": "Program Manager, Completions, Commissioning & Start-Up (CCS), Trinidad & Guyana Operations",
@@ -16012,6 +16012,78 @@
       "link": "https://fa-eqnr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1020/job/2035",
       "category": "other",
       "first_seen": "2026-12-04T11:25:50Z"
+    },
+    {
+      "title": "Sales Agent",
+      "company": "Synergy Project Management and Building Co. Ltd",
+      "location": "San Fernando, South West, TT",
+      "source": "JobsTT",
+      "link": "https://jobstt.com/job/sales-agent",
+      "category": "other",
+      "first_seen": "2026-12-04T18:35:06Z"
+    },
+    {
+      "title": "Technical Executive Liaison",
+      "company": "Progressive Recruitment Specialist",
+      "location": "Point Lisas or Claxton Bay, Central, TT",
+      "source": "JobsTT",
+      "link": "https://jobstt.com/job/technical-executive-liaison",
+      "category": "other",
+      "first_seen": "2026-12-04T18:35:06Z"
+    },
+    {
+      "title": "Forklift / Truck Diesel Mechanic",
+      "company": "Bhagwansingh’s Hardware and Steel Industries Ltd",
+      "location": "Couva or Freeport, Central, TT",
+      "source": "JobsTT",
+      "link": "https://jobstt.com/job/forklift-truck-diesel-mechanic",
+      "category": "other",
+      "first_seen": "2026-12-04T18:35:06Z"
+    },
+    {
+      "title": "Front Desk Representative",
+      "company": "",
+      "location": "Chaguanas",
+      "source": "CaribbeanJobs",
+      "link": "https://www.caribbeanjobs.com/Front-Desk-Representative-Job-242647.aspx",
+      "category": "other",
+      "first_seen": "2026-12-04T18:35:06Z"
+    },
+    {
+      "title": "Team Leader-Call Center",
+      "company": "UNICOMER Group",
+      "location": "Chaguanas",
+      "source": "CaribbeanJobs",
+      "link": "https://www.caribbeanjobs.com/Team-Leader-Call-Center-Job-242630.aspx",
+      "category": "other",
+      "first_seen": "2026-12-04T18:35:06Z"
+    },
+    {
+      "title": "Administrative Clerk (OBO)",
+      "company": "U.S. Embassy Port of Spain",
+      "location": "Port of Spain, Trinidad & Tobago",
+      "source": "US Embassy",
+      "link": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=oevsww13pt0&returnToSearch=true&jnum=79354&orgId=175",
+      "category": "other",
+      "first_seen": "2026-12-04T18:35:06Z"
+    },
+    {
+      "title": "Chauffeur",
+      "company": "U.S. Embassy Port of Spain",
+      "location": "Port of Spain, Trinidad & Tobago",
+      "source": "US Embassy",
+      "link": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=oevsww13pt0&returnToSearch=true&jnum=79312&orgId=175",
+      "category": "other",
+      "first_seen": "2026-12-04T18:35:06Z"
+    },
+    {
+      "title": "Consular Associate",
+      "company": "U.S. Embassy Port of Spain",
+      "location": "Port of Spain, Trinidad & Tobago",
+      "source": "US Embassy",
+      "link": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=oevsww13pt0&returnToSearch=true&jnum=79384&orgId=175",
+      "category": "other",
+      "first_seen": "2026-12-04T18:35:06Z"
     }
   ]
 }
