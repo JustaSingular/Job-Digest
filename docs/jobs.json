@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T18:36:19Z",
-  "count": 1787,
+  "updated": "2026-12-05T04:04:29Z",
+  "count": 1794,
   "jobs": [
     {
       "title": "Program Manager, Completions, Commissioning & Start-Up (CCS), Trinidad & Guyana Operations",
@@ -16084,6 +16084,69 @@
       "link": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=oevsww13pt0&returnToSearch=true&jnum=79384&orgId=175",
       "category": "other",
       "first_seen": "2026-12-04T18:35:06Z"
+    },
+    {
+      "title": "Junior Systems Administrator",
+      "company": "ANSA McAL Limited",
+      "location": "Tunapuna/Piarco / Port-of-Spain",
+      "source": "CaribbeanJobs",
+      "link": "https://www.caribbeanjobs.com/Junior-Systems-Administrator-Job-242675.aspx",
+      "category": "it",
+      "first_seen": "2026-12-05T04:03:23Z"
+    },
+    {
+      "title": "Commercial Pricing & Analytics Manager",
+      "company": "S.M. Jaleel and Company Limited",
+      "location": "Oropouche or Otaheite, South West, TT",
+      "source": "JobsTT",
+      "link": "https://jobstt.com/job/commercial-pricing-analytics-manager",
+      "category": "other",
+      "first_seen": "2026-12-05T04:03:23Z"
+    },
+    {
+      "title": "Technical & Food Service Sales Coordinator",
+      "company": "Caribbean Roasters",
+      "location": "Diego-Martin or Westmoorings, North West, TT",
+      "source": "JobsTT",
+      "link": "https://jobstt.com/job/technical-food-service-sales-coordinator",
+      "category": "other",
+      "first_seen": "2026-12-05T04:03:23Z"
+    },
+    {
+      "title": "Accountant",
+      "company": "",
+      "location": "Port of Spain, Trinidad & Tobago",
+      "source": "EveCaribbean",
+      "link": "https://evecaribbean.com/tt/job/accountant/",
+      "category": "other",
+      "first_seen": "2026-12-05T04:03:23Z"
+    },
+    {
+      "title": "Administrative Clerk (OBO)",
+      "company": "U.S. Embassy Port of Spain",
+      "location": "Port of Spain, Trinidad & Tobago",
+      "source": "US Embassy",
+      "link": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=rtvrl0z3pt0&returnToSearch=true&jnum=79354&orgId=175",
+      "category": "other",
+      "first_seen": "2026-12-05T04:03:23Z"
+    },
+    {
+      "title": "Chauffeur",
+      "company": "U.S. Embassy Port of Spain",
+      "location": "Port of Spain, Trinidad & Tobago",
+      "source": "US Embassy",
+      "link": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=rtvrl0z3pt0&returnToSearch=true&jnum=79312&orgId=175",
+      "category": "other",
+      "first_seen": "2026-12-05T04:03:23Z"
+    },
+    {
+      "title": "Consular Associate",
+      "company": "U.S. Embassy Port of Spain",
+      "location": "Port of Spain, Trinidad & Tobago",
+      "source": "US Embassy",
+      "link": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=rtvrl0z3pt0&returnToSearch=true&jnum=79384&orgId=175",
+      "category": "other",
+      "first_seen": "2026-12-05T04:03:23Z"
     }
   ]
 }
