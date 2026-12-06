@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T18:33:47Z",
-  "count": 1797,
+  "updated": "2026-12-06T03:42:46Z",
+  "count": 1800,
   "jobs": [
     {
       "title": "Program Manager, Completions, Commissioning & Start-Up (CCS), Trinidad & Guyana Operations",
@@ -16174,6 +16174,33 @@
       "link": "https://www.jobstt.com/job/sales-agent",
       "category": "other",
       "first_seen": "2026-12-05T18:32:40Z"
+    },
+    {
+      "title": "Administrative Clerk (OBO)",
+      "company": "U.S. Embassy Port of Spain",
+      "location": "Port of Spain, Trinidad & Tobago",
+      "source": "US Embassy",
+      "link": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=ektyrwx3pt0&returnToSearch=true&jnum=79354&orgId=175",
+      "category": "other",
+      "first_seen": "2026-12-06T03:41:02Z"
+    },
+    {
+      "title": "Chauffeur",
+      "company": "U.S. Embassy Port of Spain",
+      "location": "Port of Spain, Trinidad & Tobago",
+      "source": "US Embassy",
+      "link": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=ektyrwx3pt0&returnToSearch=true&jnum=79312&orgId=175",
+      "category": "other",
+      "first_seen": "2026-12-06T03:41:02Z"
+    },
+    {
+      "title": "Consular Associate",
+      "company": "U.S. Embassy Port of Spain",
+      "location": "Port of Spain, Trinidad & Tobago",
+      "source": "US Embassy",
+      "link": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=ektyrwx3pt0&returnToSearch=true&jnum=79384&orgId=175",
+      "category": "other",
+      "first_seen": "2026-12-06T03:41:02Z"
     }
   ]
 }
