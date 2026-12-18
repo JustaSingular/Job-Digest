@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T01:59:36Z",
-  "count": 1958,
+  "updated": "2026-12-18T16:04:11Z",
+  "count": 1960,
   "jobs": [
     {
       "title": "Program Manager, Completions, Commissioning & Start-Up (CCS), Trinidad & Guyana Operations",
@@ -17623,6 +17623,24 @@
       "link": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=qtlfvnlbpt0&returnToSearch=true&jnum=79384&orgId=175",
       "category": "other",
       "first_seen": "2026-12-18T01:55:49Z"
+    },
+    {
+      "title": "Digital Content and Marketing Officer",
+      "company": "Krystal Tours",
+      "location": "Port-of-Spain",
+      "source": "CaribbeanJobs",
+      "link": "https://www.caribbeanjobs.com/Digital-Content-and-Marketing-Officer-Job-243246.aspx",
+      "category": "other",
+      "first_seen": "2026-12-18T16:00:27Z"
+    },
+    {
+      "title": "Consular Associate",
+      "company": "U.S. Embassy Port of Spain",
+      "location": "Port of Spain, Trinidad & Tobago",
+      "source": "US Embassy",
+      "link": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=tctwb29bpt0&returnToSearch=true&jnum=79384&orgId=175",
+      "category": "other",
+      "first_seen": "2026-12-18T16:00:27Z"
     }
   ]
 }
