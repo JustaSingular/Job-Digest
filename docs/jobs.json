@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T01:42:30Z",
-  "count": 1964,
+  "updated": "2026-12-20T15:30:41Z",
+  "count": 1965,
   "jobs": [
     {
       "title": "Program Manager, Completions, Commissioning & Start-Up (CCS), Trinidad & Guyana Operations",
@@ -17677,6 +17677,15 @@
       "link": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=dgh2sutrpt0&returnToSearch=true&jnum=79384&orgId=175",
       "category": "other",
       "first_seen": "2026-12-20T01:40:28Z"
+    },
+    {
+      "title": "Consular Associate",
+      "company": "U.S. Embassy Port of Spain",
+      "location": "Port of Spain, Trinidad & Tobago",
+      "source": "US Embassy",
+      "link": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=ve5brkdbpt0&returnToSearch=true&jnum=79384&orgId=175",
+      "category": "other",
+      "first_seen": "2026-12-20T15:29:29Z"
     }
   ]
 }
