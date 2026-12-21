@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T15:30:41Z",
-  "count": 1965,
+  "updated": "2026-12-21T01:49:33Z",
+  "count": 1971,
   "jobs": [
     {
       "title": "Program Manager, Completions, Commissioning & Start-Up (CCS), Trinidad & Guyana Operations",
@@ -17686,6 +17686,60 @@
       "link": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=ve5brkdbpt0&returnToSearch=true&jnum=79384&orgId=175",
       "category": "other",
       "first_seen": "2026-12-20T15:29:29Z"
+    },
+    {
+      "title": "IT Helpdesk Specialist ABC",
+      "company": "Digicel",
+      "location": "Oranjestad, AW",
+      "source": "Digicel",
+      "link": "https://careers.digicelgroup.com/job/Oranjestad-IT-Helpdesk-Specialist-ABC/1380666057/",
+      "category": "it",
+      "first_seen": "2026-12-21T01:48:50Z"
+    },
+    {
+      "title": "Service Delivery and Support Engineer ABC",
+      "company": "Digicel",
+      "location": "Willemstad, CW",
+      "source": "Digicel",
+      "link": "https://careers.digicelgroup.com/job/Willemstad-Service-Delivery-and-Support-Engineer-ABC/1380665857/",
+      "category": "it",
+      "first_seen": "2026-12-21T01:48:50Z"
+    },
+    {
+      "title": "Store Agent",
+      "company": "Digicel",
+      "location": "Willemstad, CW",
+      "source": "Digicel",
+      "link": "https://careers.digicelgroup.com/job/Willemstad-Store-Agent/1380665757/",
+      "category": "other",
+      "first_seen": "2026-12-21T01:48:50Z"
+    },
+    {
+      "title": "Business Account Manager",
+      "company": "Digicel",
+      "location": "Willemstad, CW",
+      "source": "Digicel",
+      "link": "https://careers.digicelgroup.com/job/Willemstad-Business-Account-Manager/1380666257/",
+      "category": "other",
+      "first_seen": "2026-12-21T01:48:50Z"
+    },
+    {
+      "title": "Sales Manager ABC",
+      "company": "Digicel",
+      "location": "Willemstad, CW",
+      "source": "Digicel",
+      "link": "https://careers.digicelgroup.com/job/Willemstad-Sales-Manager-ABC/1380665957/",
+      "category": "other",
+      "first_seen": "2026-12-21T01:48:50Z"
+    },
+    {
+      "title": "Consular Associate",
+      "company": "U.S. Embassy Port of Spain",
+      "location": "Port of Spain, Trinidad & Tobago",
+      "source": "US Embassy",
+      "link": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=surwtxlnpt0&returnToSearch=true&jnum=79384&orgId=175",
+      "category": "other",
+      "first_seen": "2026-12-21T01:48:50Z"
     }
   ]
 }
