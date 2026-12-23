@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T17:21:25Z",
-  "count": 1988,
+  "updated": "2026-12-23T03:07:19Z",
+  "count": 1992,
   "jobs": [
     {
       "title": "Program Manager, Completions, Commissioning & Start-Up (CCS), Trinidad & Guyana Operations",
@@ -17893,6 +17893,42 @@
       "link": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=cvlvudlrpt0&returnToSearch=true&jnum=79384&orgId=175",
       "category": "other",
       "first_seen": "2026-12-22T17:19:53Z"
+    },
+    {
+      "title": "Administrative Support Personnel",
+      "company": "Eve Anderson Recruitment Ltd",
+      "location": "Port-of-Spain / San Fernando / St. Augustine/Valsayn",
+      "source": "CaribbeanJobs",
+      "link": "https://www.caribbeanjobs.com/Administrative-Support-Personnel-Job-243387.aspx",
+      "category": "other",
+      "first_seen": "2026-12-23T03:04:15Z"
+    },
+    {
+      "title": "Security Manager",
+      "company": "",
+      "location": "San Juan/Barataria / St. Augustine/Valsayn",
+      "source": "CaribbeanJobs",
+      "link": "https://www.caribbeanjobs.com/Security-Manager-Job-243381.aspx",
+      "category": "other",
+      "first_seen": "2026-12-23T03:04:15Z"
+    },
+    {
+      "title": "Buying Manager (Optical)",
+      "company": "UNICOMER Group",
+      "location": "Chaguanas / Couva/Point Lisas / San Juan/Barataria",
+      "source": "CaribbeanJobs",
+      "link": "https://www.caribbeanjobs.com/Buying-Manager-Optical-Job-243380.aspx",
+      "category": "other",
+      "first_seen": "2026-12-23T03:04:15Z"
+    },
+    {
+      "title": "Consular Associate",
+      "company": "U.S. Embassy Port of Spain",
+      "location": "Port of Spain, Trinidad & Tobago",
+      "source": "US Embassy",
+      "link": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=q1drndhnpt0&returnToSearch=true&jnum=79384&orgId=175",
+      "category": "other",
+      "first_seen": "2026-12-23T03:04:15Z"
     }
   ]
 }
