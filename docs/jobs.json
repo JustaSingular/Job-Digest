@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T03:07:19Z",
-  "count": 1992,
+  "updated": "2026-12-23T16:58:58Z",
+  "count": 1996,
   "jobs": [
     {
       "title": "Program Manager, Completions, Commissioning & Start-Up (CCS), Trinidad & Guyana Operations",
@@ -17929,6 +17929,42 @@
       "link": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=q1drndhnpt0&returnToSearch=true&jnum=79384&orgId=175",
       "category": "other",
       "first_seen": "2026-12-23T03:04:15Z"
+    },
+    {
+      "title": "Bond Warehouse Keeper",
+      "company": "A.S. Bryden & Sons (Trinidad) Limited",
+      "location": "Chaguanas",
+      "source": "CaribbeanJobs",
+      "link": "https://www.caribbeanjobs.com/Bond-Warehouse-Keeper-Job-243404.aspx",
+      "category": "other",
+      "first_seen": "2026-12-23T16:57:46Z"
+    },
+    {
+      "title": "AutoCAD Draughtsman",
+      "company": "Penal Debe Regional Corporation (PDRC)",
+      "location": "Debe",
+      "source": "EmployTT",
+      "link": "https://employtt.gov.tt/jobs/view/2977",
+      "category": "other",
+      "first_seen": "2026-12-23T16:57:46Z"
+    },
+    {
+      "title": "Recruiter",
+      "company": "Digicel",
+      "location": "Kingston, JM, WI",
+      "source": "Digicel",
+      "link": "https://careers.digicelgroup.com/job/Kingston-Recruiter-WI/1380975457/",
+      "category": "other",
+      "first_seen": "2026-12-23T16:57:46Z"
+    },
+    {
+      "title": "Consular Associate",
+      "company": "U.S. Embassy Port of Spain",
+      "location": "Port of Spain, Trinidad & Tobago",
+      "source": "US Embassy",
+      "link": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=aznwohprpt0&returnToSearch=true&jnum=79384&orgId=175",
+      "category": "other",
+      "first_seen": "2026-12-23T16:57:46Z"
     }
   ]
 }
