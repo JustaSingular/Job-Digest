@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T03:01:57Z",
-  "count": 2001,
+  "updated": "2026-12-24T16:58:14Z",
+  "count": 2005,
   "jobs": [
     {
       "title": "Program Manager, Completions, Commissioning & Start-Up (CCS), Trinidad & Guyana Operations",
@@ -18010,6 +18010,42 @@
       "link": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=zhpsrexnpt0&returnToSearch=true&jnum=79384&orgId=175",
       "category": "other",
       "first_seen": "2026-12-24T03:00:13Z"
+    },
+    {
+      "title": "Collections Specialist",
+      "company": "Ascensos - A FirstSource Company",
+      "location": "Port-of-Spain",
+      "source": "CaribbeanJobs",
+      "link": "https://www.caribbeanjobs.com/Collections-Specialist-Job-243460.aspx",
+      "category": "other",
+      "first_seen": "2026-12-24T16:57:08Z"
+    },
+    {
+      "title": "Human Resource Manager",
+      "company": "Trinidad and Tobago Postal Corporation",
+      "location": "Piarco",
+      "source": "EmployTT",
+      "link": "https://employtt.gov.tt/jobs/view/2978",
+      "category": "other",
+      "first_seen": "2026-12-24T16:57:08Z"
+    },
+    {
+      "title": "Washbay Attendant",
+      "company": "The Vehicle Management Corporation of Trinidad and Tobago Limited (VMCOTT)",
+      "location": "Beetham Estate Gardens",
+      "source": "EmployTT",
+      "link": "https://employtt.gov.tt/jobs/view/2979",
+      "category": "other",
+      "first_seen": "2026-12-24T16:57:08Z"
+    },
+    {
+      "title": "Consular Associate",
+      "company": "U.S. Embassy Port of Spain",
+      "location": "Port of Spain, Trinidad & Tobago",
+      "source": "US Embassy",
+      "link": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=tvnjbhj3pt0&returnToSearch=true&jnum=79384&orgId=175",
+      "category": "other",
+      "first_seen": "2026-12-24T16:57:08Z"
     }
   ]
 }
