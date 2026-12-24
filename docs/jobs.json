@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T16:58:58Z",
-  "count": 1996,
+  "updated": "2026-12-24T03:01:57Z",
+  "count": 2001,
   "jobs": [
     {
       "title": "Program Manager, Completions, Commissioning & Start-Up (CCS), Trinidad & Guyana Operations",
@@ -17965,6 +17965,51 @@
       "link": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=aznwohprpt0&returnToSearch=true&jnum=79384&orgId=175",
       "category": "other",
       "first_seen": "2026-12-23T16:57:46Z"
+    },
+    {
+      "title": "Finance Business Solution Analyst",
+      "company": "Guardian Group",
+      "location": "Trinidad and Tobago",
+      "source": "Guardian Group",
+      "link": "https://fa-eqnr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1020/job/2073",
+      "category": "it",
+      "first_seen": "2026-12-24T03:00:13Z"
+    },
+    {
+      "title": "Medical Office Receptionist",
+      "company": "GMS Associates International Ltd",
+      "location": "St.Augustine or Tunapuna or Tacarigua, North Central, TT",
+      "source": "JobsTT",
+      "link": "https://jobstt.com/job/medical-office-receptionist",
+      "category": "other",
+      "first_seen": "2026-12-24T03:00:13Z"
+    },
+    {
+      "title": "Back Office Call Center Agent",
+      "company": "Ascensos - A FirstSource Company",
+      "location": "D'Martin/Chaguaramas / Port-of-Spain / San Juan/Barataria",
+      "source": "CaribbeanJobs",
+      "link": "https://www.caribbeanjobs.com/Back-Office-Call-Center-Agent-Job-243416.aspx",
+      "category": "other",
+      "first_seen": "2026-12-24T03:00:13Z"
+    },
+    {
+      "title": "Regional Parish Operations Supervisor",
+      "company": "Digicel",
+      "location": "Kingston, JM, WI",
+      "source": "Digicel",
+      "link": "https://careers.digicelgroup.com/job/Kingston-Regional-Parish-Operations-Supervisor-WI/1374502757/",
+      "category": "other",
+      "first_seen": "2026-12-24T03:00:13Z"
+    },
+    {
+      "title": "Consular Associate",
+      "company": "U.S. Embassy Port of Spain",
+      "location": "Port of Spain, Trinidad & Tobago",
+      "source": "US Embassy",
+      "link": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=zhpsrexnpt0&returnToSearch=true&jnum=79384&orgId=175",
+      "category": "other",
+      "first_seen": "2026-12-24T03:00:13Z"
     }
   ]
 }
