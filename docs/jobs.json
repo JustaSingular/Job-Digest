@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T04:34:21Z",
-  "count": 2021,
+  "updated": "2026-12-29T17:41:34Z",
+  "count": 2025,
   "jobs": [
     {
       "title": "Program Manager, Completions, Commissioning & Start-Up (CCS), Trinidad & Guyana Operations",
@@ -18190,6 +18190,42 @@
       "link": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=r3h1oflbpt0&returnToSearch=true&jnum=79384&orgId=175",
       "category": "other",
       "first_seen": "2026-12-29T04:33:26Z"
+    },
+    {
+      "title": "Data Analytics",
+      "company": "Jo-Anne Mouttet & Associates",
+      "location": "Point Fortin/La Brea / San Fernando",
+      "source": "CaribbeanJobs",
+      "link": "https://www.caribbeanjobs.com/Data-Analytics-Job-243550.aspx",
+      "category": "it",
+      "first_seen": "2026-12-29T17:38:35Z"
+    },
+    {
+      "title": "Assistant Manager",
+      "company": "",
+      "location": "Arima/Sangre Grande / Chaguanas / Tunapuna/Piarco",
+      "source": "CaribbeanJobs",
+      "link": "https://www.caribbeanjobs.com/Assistant-Manager-Job-243566.aspx",
+      "category": "other",
+      "first_seen": "2026-12-29T17:38:35Z"
+    },
+    {
+      "title": "AC/HVAC Supervisor",
+      "company": "",
+      "location": "Chaguanas / Couva/Point Lisas / San Fernando",
+      "source": "CaribbeanJobs",
+      "link": "https://www.caribbeanjobs.com/AC-HVAC-Supervisor-Job-243557.aspx",
+      "category": "other",
+      "first_seen": "2026-12-29T17:38:35Z"
+    },
+    {
+      "title": "Consular Associate",
+      "company": "U.S. Embassy Port of Spain",
+      "location": "Port of Spain, Trinidad & Tobago",
+      "source": "US Embassy",
+      "link": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=twxymfvbpt0&returnToSearch=true&jnum=79384&orgId=175",
+      "category": "other",
+      "first_seen": "2026-12-29T17:38:35Z"
     }
   ]
 }
