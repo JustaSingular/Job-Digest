@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T03:25:55Z",
-  "count": 2033,
+  "updated": "2026-12-31T17:40:08Z",
+  "count": 2036,
   "jobs": [
     {
       "title": "Program Manager, Completions, Commissioning & Start-Up (CCS), Trinidad & Guyana Operations",
@@ -18298,6 +18298,33 @@
       "link": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=m3rjdxjbpt0&returnToSearch=true&jnum=79384&orgId=175",
       "category": "other",
       "first_seen": "2026-12-31T03:24:32Z"
+    },
+    {
+      "title": "Technical Services Manager",
+      "company": "UNICOMER Group",
+      "location": "Chaguanas",
+      "source": "CaribbeanJobs",
+      "link": "https://www.caribbeanjobs.com/Technical-Services-Manager-Job-243658.aspx",
+      "category": "other",
+      "first_seen": "2026-12-31T17:38:26Z"
+    },
+    {
+      "title": "MARKETING ASSISTANT",
+      "company": "Mario’s Pizzeria Limited",
+      "location": "Port-of-Spain",
+      "source": "CaribbeanJobs",
+      "link": "https://www.caribbeanjobs.com/MARKETING-ASSISTANT-Job-243652.aspx",
+      "category": "other",
+      "first_seen": "2026-12-31T17:38:26Z"
+    },
+    {
+      "title": "Consular Associate",
+      "company": "U.S. Embassy Port of Spain",
+      "location": "Port of Spain, Trinidad & Tobago",
+      "source": "US Embassy",
+      "link": "https://erajobs.state.gov/dos-era/vacancy/viewVacancyDetail.hms?_ref=m0vjee5npt0&returnToSearch=true&jnum=79384&orgId=175",
+      "category": "other",
+      "first_seen": "2026-12-31T17:38:26Z"
     }
   ]
 }
